@@ -2,7 +2,7 @@
 layout: home
 
 hero:
-  name: "Universal STIG Browser 1.3"
+  name: "Universal STIG Browser 1.5"
   tagline: Native DISA STIG Viewer for the Apple platform.
   image:
     src: /images/USB.png
@@ -15,7 +15,7 @@ hero:
     <img class="badge-light" src="/images/app-store-dark.svg" alt="Download on the App Store" height="50">
     <img class="badge-dark" src="/images/app-store-light.svg" alt="Download on the App Store" height="50">
   </a><p style="text-align: left; font-size: 0.95rem; margin-top: 0.5rem;">
-  <strong>Requires:</strong> macOS 14+, iOS 17+, iPadOS 17+, visionOS 2.0+
+  <strong>Requires:</strong> macOS 26+, iOS 26+, iPadOS 26+, visionOS 26.0+
 </p>
 </div>
 
